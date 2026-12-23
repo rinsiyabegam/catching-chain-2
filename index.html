@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catching Chain</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="800" height="600" aria-label="Catching Chain game canvas"></canvas>
+
+      <header class="hud" aria-live="polite">
+        <div class="hud-stat">
+          <span class="label">Score</span>
+          <span id="scoreValue" class="value">0</span>
+        </div>
+        <div class="hud-stat">
+          <span class="label">Chain</span>
+          <span id="chainValue" class="value accent">x1</span>
+        </div>
+        <div class="hud-stat">
+          <span class="label">Lives</span>
+          <span id="livesValue" class="value">3</span>
+        </div>
+        <div class="hud-stat">
+          <span class="label">Best</span>
+          <span id="bestValue" class="value">0</span>
+        </div>
+      </header>
+
+      <section id="menuOverlay" class="overlay visible">
+        <h1>Catching Chain</h1>
+        <p class="subtitle">Move with <strong>Arrow Keys</strong>, <strong>A/D</strong>, or <strong>Mouse/Touch</strong>.<br />Catch matching orbs to build your chain!</p>
+        <button id="startBtn" type="button">Start Game</button>
+      </section>
+
+      <section id="gameOverOverlay" class="overlay">
+        <h2>Game Over</h2>
+        <p class="summary">Final Score: <strong id="finalScore">0</strong></p>
+        <p class="summary">Best Chain: <strong id="finalBestChain">x1</strong></p>
+        <button id="restartBtn" type="button">Play Again</button>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
